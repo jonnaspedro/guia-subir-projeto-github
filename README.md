@@ -115,5 +115,5 @@ Sinta-se livre para usar, modificar e distribuir.
 
 ## Autor
 
-Jonnas Pedro
-GitHub: https://github.com/jonnaspedro
+- Jonnas Pedro
+- GitHub: https://github.com/jonnaspedro
